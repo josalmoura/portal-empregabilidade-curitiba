@@ -1,0 +1,106 @@
+/* ============================================
+   CSS DICAS - Página de Dicas de Entrevista
+   Estilos específicos dos cards de dicas
+   ============================================ */
+
+/* Grid de dicas */
+.dicas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Card de dica individual */
+.dica-card {
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 25px;
+  transition: all 0.3s;
+}
+
+.dica-card:hover {
+  border-color: #3498db;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dica-icon {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.dica-card h3 {
+  color: #2c3e50;
+  font-size: 1.2em;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.dica-card p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95em;
+}
+
+/* Seção de destaque */
+.dica-destaque {
+  background: #2c3e50;
+  color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+
+.dica-destaque h3 {
+  color: #3498db;
+  font-size: 1.3em;
+  margin-bottom: 15px;
+}
+
+.dica-destaque p {
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* Lista de checklists */
+.checklist {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 20px 0;
+}
+
+.checklist h4 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.checklist ul {
+  list-style: none;
+}
+
+.checklist li {
+  padding: 8px 0;
+  padding-left: 30px;
+  position: relative;
+  color: #555;
+}
+
+.checklist li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+/* Responsivo das dicas */
+@media (max-width: 768px) {
+  .dicas-grid {
+    grid-template-columns: 1fr;
+  }
+}

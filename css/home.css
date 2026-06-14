@@ -1,0 +1,63 @@
+/* ============================================
+   CSS HOME - Página Inicial (index.html)
+   Estilos específicos da landing page
+   ============================================ */
+
+/* Grid de opções na home */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Cards da home são clicáveis */
+.option-card {
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.option-card .btn {
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* Seção de boas-vindas */
+.welcome-text {
+  font-size: 1.1em;
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Botão de ação principal na home */
+.cta-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 18px 40px;
+  background: #27ae60;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.cta-button:hover {
+  background: #219a52;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+/* Responsivo específico da home */
+@media (max-width: 768px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+}

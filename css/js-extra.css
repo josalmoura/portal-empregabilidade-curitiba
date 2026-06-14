@@ -1,0 +1,195 @@
+/* ============================================
+   CSS PARA FUNCIONALIDADES JAVASCRIPT
+   Adicione AO FINAL do seu style.css
+   ============================================ */
+
+/* 1. BOTÃO MENU MOBILE */
+.menu-mobile-btn {
+  display: none;
+  background: #34495e;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  font-size: 1.1em;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .menu-mobile-btn {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+  }
+
+  .nav.ativo {
+    display: flex;
+  }
+
+  .nav a {
+    display: block;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* 2. BARRA DE PROGRESSO */
+#barra-progresso {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+  width: 0%;
+  z-index: 9999;
+  transition: width 0.1s;
+}
+
+/* 3. MODO ESCURO */
+body.modo-escuro {
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.modo-escuro .header {
+  background: linear-gradient(135deg, #0f3460, #16213e);
+}
+
+body.modo-escuro .nav {
+  background: #16213e;
+}
+
+body.modo-escuro .section,
+body.modo-escuro .card,
+body.modo-escuro .site-card,
+body.modo-escuro .dica-card {
+  background: #16213e;
+  border-color: #0f3460;
+  color: #e0e0e0;
+}
+
+body.modo-escuro .section-title {
+  color: #3498db;
+  border-bottom-color: #3498db;
+}
+
+body.modo-escuro .footer {
+  background: #0f3460;
+}
+
+/* 4. ANIMAÇÃO SCROLL */
+.animar-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.animar-scroll.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 5. PERGUNTAS CLICÁVEIS */
+.pergunta-clicavel {
+  cursor: pointer;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+}
+
+.pergunta-clicavel:hover {
+  background: #e3f2fd;
+  transform: translateX(5px);
+}
+
+.pergunta-clicavel h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+}
+
+.toggle-icone {
+  font-size: 1.2em;
+  color: #3498db;
+}
+
+.resposta {
+  display: none;
+  padding: 15px;
+  margin-top: 15px;
+  background: white;
+  border-radius: 5px;
+  border-left: 4px solid #3498db;
+}
+
+.resposta.ativa {
+  display: block;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+/* 6. BOTÃO TEMA */
+#btn-tema {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1em;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+  z-index: 1000;
+}
+
+#btn-tema:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 7. CAMPO DE BUSCA */
+#busca-vagas {
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 1.1em;
+  border: 2px solid #ddd;
+  border-radius: 50px;
+  margin-bottom: 30px;
+  transition: border-color 0.3s;
+}
+
+#busca-vagas:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.2);
+}
+
+/* 8. CONTADOR DE VISITAS */
+#contador-visitas {
+  text-align: center;
+  color: #7f8c8d;
+  font-size: 0.9em;
+  margin-top: 10px;
+}

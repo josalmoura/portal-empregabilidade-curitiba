@@ -1,0 +1,234 @@
+/* ============================================
+   CSS CURRICULO - Página de Currículo
+   ============================================ */
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cv-preview {
+  background: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  border-radius: 10px;
+  padding: 25px;
+  font-family: "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+.cv-preview h3 {
+  text-align: center;
+  font-size: 1.4em;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cv-preview .contact-info {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.cv-preview .section {
+  margin-bottom: 15px;
+}
+
+.cv-preview .section-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 1px solid #333;
+  margin-bottom: 5px;
+  font-size: 0.9em;
+}
+
+.cv-preview .section-content {
+  font-size: 0.9em;
+  text-align: justify;
+}
+
+.rules-list {
+  list-style: none;
+}
+
+.rules-list li {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  transition: transform 0.2s;
+}
+
+.rules-list li:hover {
+  transform: translateX(5px);
+}
+
+.rules-list .do {
+  background: #d4edda;
+  border-left: 4px solid #28a745;
+}
+
+.rules-list .dont {
+  background: #f8d7da;
+  border-left: 4px solid #dc3545;
+}
+
+.rules-list .icon {
+  font-size: 1.5em;
+  flex-shrink: 0;
+}
+
+.rules-list .text strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #333;
+}
+
+.rules-list .text {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.download-section {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.download-section h2 {
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+.download-section p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 1.1em;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-download:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.locations-section {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.locations-section h2 {
+  color: #667eea;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.location-card {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 25px;
+  border-left: 5px solid #667eea;
+  transition: transform 0.3s;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.location-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+.location-card p {
+  color: #666;
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+
+.location-card .tag {
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  margin-top: 10px;
+}
+
+.alert-box {
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #856404;
+}
+
+.alert-box strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1.1em;
+}
+
+.highlight {
+  background: yellow;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  .locations-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,363 @@
+/* ============================================
+   CSS GLOBAL - Portal Empregabilidade Curitiba
+   Estilos compartilhados por todas as páginas
+   ============================================ */
+
+/* Reset e Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container principal */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  min-height: 100vh;
+}
+
+/* ============================================
+   HEADER - Todas as páginas
+   ============================================ */
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.2em;
+  font-weight: 300;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.header h1 span {
+  font-weight: 700;
+  color: #3498db;
+}
+
+.header p {
+  font-size: 1.1em;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* ============================================
+   NAVEGAÇÃO - Todas as páginas
+   ============================================ */
+.nav {
+  background: #34495e;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  display: block;
+  transition: background 0.3s;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  background: #3498db;
+}
+
+.nav a.active {
+  background: #3498db;
+}
+
+/* ============================================
+   CONTEÚDO BASE
+   ============================================ */
+.content {
+  padding: 40px 30px;
+}
+
+/* Títulos de página padrão */
+.page-title {
+  font-size: 1.8em;
+  color: #2c3e50;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #3498db;
+  display: inline-block;
+}
+
+.page-subtitle {
+  color: #7f8c8d;
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+/* ============================================
+   BOTÕES GLOBAIS
+   ============================================ */
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btn-success {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #219a52;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.btn-large {
+  padding: 18px 40px;
+  font-size: 1.1em;
+}
+
+/* ============================================
+   CARDS GLOBAIS
+   ============================================ */
+.card {
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 30px;
+  transition: all 0.3s;
+}
+
+.card:hover {
+  border-color: #3498db;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.card h3 {
+  color: #2c3e50;
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card p {
+  color: #7f8c8d;
+  font-size: 0.95em;
+  text-align: center;
+}
+
+/* ============================================
+   INFO BOXES
+   ============================================ */
+.info-box {
+  background: #e8f4f8;
+  border-left: 5px solid #3498db;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.info-box h4 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.info-box ul {
+  margin-left: 20px;
+  color: #555;
+}
+
+.info-box li {
+  margin-bottom: 8px;
+}
+
+/* ============================================
+   SEÇÕES
+   ============================================ */
+.section {
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: 1.3em;
+  color: #2c3e50;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #3498db;
+  display: inline-block;
+}
+
+/* ============================================
+   FOOTER - Todas as páginas
+   ============================================ */
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+.footer p {
+  opacity: 0.8;
+  font-size: 0.9em;
+}
+
+.footer-small {
+  margin-top: 10px;
+  font-size: 0.85em;
+  opacity: 0.6;
+}
+
+/* ============================================
+   FORMULÁRIOS BASE
+   ============================================ */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+
+.form-group label .required {
+  color: #e74c3c;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ============================================
+   RESPONSIVO GLOBAL
+   ============================================ */
+@media (max-width: 768px) {
+  .header {
+    padding: 30px 20px;
+  }
+
+  .header h1 {
+    font-size: 1.6em;
+  }
+
+  .nav a {
+    padding: 12px 20px;
+    font-size: 0.9em;
+  }
+
+  .content {
+    padding: 25px 20px;
+  }
+
+  .page-title {
+    font-size: 1.4em;
+  }
+}
+
+/* ============================================
+   UTILITÁRIOS
+   ============================================ */
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.hidden {
+  display: none;
+}
